@@ -33,3 +33,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2026-05-16] Added unit tests for core functions.
 - [2026-05-21] Updated dependencies.
 - [2026-07-15] Updated dependencies.
+- [2025-06-25] Adjusted logic flow.
