@@ -51,3 +51,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2025-10-17] Adjusted logic flow.
 - [2025-10-29] Adjusted logic flow.
 - [2025-11-03] Minor performance improvement.
+- [2025-11-11] Minor tweak to configuration.
