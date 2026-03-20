@@ -67,3 +67,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2026-03-11] Refactored utility code.
 - [2026-03-13] Removed unused variables.
 - [2026-03-20] Removed unused variables.
+- [2026-03-20] Adjusted logic flow.
