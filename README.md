@@ -24,3 +24,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2026-01-29] Refactored controllers.
 - [2026-03-30] Updated dependencies.
 - [2026-04-11] Fixed state management bug.
+- [2026-04-14] Resolved merge conflicts and cleaned up code.
