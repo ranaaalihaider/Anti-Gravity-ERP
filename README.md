@@ -71,3 +71,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2026-03-26] Typo fix in documentation.
 - [2026-03-29] Updated inline comments.
 - [2026-04-07] Typo fix in documentation.
+- [2026-04-20] Adjusted logic flow.
