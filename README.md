@@ -27,3 +27,4 @@ A next-generation ERP. Modern ERP architecture, Modular design, AI-ready, Busine
 - [2026-04-14] Resolved merge conflicts and cleaned up code.
 - [2026-04-17] Updated UI components.
 - [2026-04-24] Implemented new module architecture.
+- [2026-04-29] Added unit tests for core functions.
